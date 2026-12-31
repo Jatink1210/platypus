@@ -1,0 +1,11 @@
+node_modules/
+# The built app, with its models and everything personal, never goes into the repository
+App/
+build/
+models/
+data/
+*.db
+*.db-*
+*.gguf
+*.onnx
+*.log
